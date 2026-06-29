@@ -1,0 +1,112 @@
+2026-06-26 22:04:18 | INFO     | kpi_analytics | KPI Analytics Application started.
+2026-06-26 22:04:26 | DEBUG    | kpi_analytics | User input: '1'
+2026-06-26 22:04:26 | INFO     | kpi_analytics | User selected: List Available KPI Names
+2026-06-26 22:04:26 | INFO     | kpi_analytics.analytics | Loading dataset from: D:\kpi_analytics_with_data\kpi_analytics\data\dataset.csv
+2026-06-26 22:04:26 | INFO     | kpi_analytics.analytics | Dataset loaded — 4199 rows, 30 columns.
+2026-06-26 22:04:26 | DEBUG    | kpi_analytics.analytics | list_kpi_names → 157 names
+2026-06-26 22:08:45 | DEBUG    | kpi_analytics | User input: '2'
+2026-06-26 22:08:45 | INFO     | kpi_analytics | User selected: Query KPI Value
+2026-06-26 22:08:55 | DEBUG    | kpi_analytics | User input: 'radio'
+2026-06-26 22:08:55 | DEBUG    | kpi_analytics.analytics | Returning cached dataset (4199 rows).
+2026-06-26 22:08:55 | DEBUG    | kpi_analytics.analytics | list_kpi_names → 157 names
+2026-06-26 22:08:55 | DEBUG    | kpi_analytics.analytics | suggest_kpi_names('radio') → 4 substring hits
+2026-06-26 22:08:55 | DEBUG    | kpi_analytics.analytics | Returning cached dataset (4199 rows).
+2026-06-26 22:08:55 | DEBUG    | kpi_analytics.analytics | list_kpi_names → 157 names
+2026-06-26 22:09:00 | DEBUG    | kpi_analytics | User input: '4'
+2026-06-26 22:09:00 | DEBUG    | kpi_analytics.analytics | Returning cached dataset (4199 rows).
+2026-06-26 22:09:10 | DEBUG    | kpi_analytics | User input: '2G'
+2026-06-26 22:09:16 | DEBUG    | kpi_analytics | User input: 'apR'
+2026-06-26 22:09:16 | DEBUG    | kpi_analytics.analytics | Returning cached dataset (4199 rows).
+2026-06-26 22:09:16 | INFO     | kpi_analytics.analytics | query_kpi called — KPI: 'Radio Network Availability - Customer Perceived', Tech: '2G', Circle: 'apR'
+2026-06-26 22:09:16 | DEBUG    | kpi_analytics.analytics | Returning cached dataset (4199 rows).
+2026-06-26 22:09:16 | DEBUG    | kpi_analytics.analytics | list_kpi_names → 157 names
+2026-06-26 22:09:16 | DEBUG    | kpi_analytics.analytics | Returning cached dataset (4199 rows).
+2026-06-26 22:09:16 | INFO     | kpi_analytics.analytics | query_kpi result — KPI: 'Radio Network Availability - Customer Perceived', Tech: '2G', Circle: 'APR', Value: 0.0
+2026-06-26 22:18:03 | DEBUG    | kpi_analytics | User input: '3'
+2026-06-26 22:18:03 | INFO     | kpi_analytics | User selected: KPI Autocomplete
+2026-06-26 22:18:07 | DEBUG    | kpi_analytics | User input: 'radio'
+2026-06-26 22:18:07 | DEBUG    | kpi_analytics.analytics | Returning cached dataset (4199 rows).
+2026-06-26 22:18:07 | DEBUG    | kpi_analytics.analytics | list_kpi_names → 157 names
+2026-06-26 22:18:07 | DEBUG    | kpi_analytics.analytics | suggest_kpi_names('radio') → 4 substring hits
+2026-06-26 22:18:14 | DEBUG    | kpi_analytics | User input: '4'
+2026-06-26 22:18:14 | INFO     | kpi_analytics | Application exited normally.
+2026-06-29 18:05:34 | INFO     | kpi_analytics | KPI Analytics Application started.
+2026-06-29 18:05:37 | DEBUG    | kpi_analytics | User input: '1'
+2026-06-29 18:05:37 | INFO     | kpi_analytics | User selected: List Available KPI Names
+2026-06-29 18:05:37 | INFO     | kpi_analytics.analytics | Loading dataset from: D:\kpi_analytics_with_data\kpi_analytics\data\dataset.csv
+2026-06-29 18:05:37 | INFO     | kpi_analytics.analytics | Dataset loaded — 4199 rows, 30 columns.
+2026-06-29 18:05:37 | DEBUG    | kpi_analytics.analytics | list_kpi_names → 157 names
+2026-06-29 18:05:50 | DEBUG    | kpi_analytics | User input: '2'
+2026-06-29 18:05:50 | INFO     | kpi_analytics | User selected: Query KPI Value
+2026-06-29 18:06:07 | DEBUG    | kpi_analytics | User input: 'radio'
+2026-06-29 18:06:07 | DEBUG    | kpi_analytics.analytics | Returning cached dataset (4199 rows).
+2026-06-29 18:06:07 | DEBUG    | kpi_analytics.analytics | list_kpi_names → 157 names
+2026-06-29 18:06:07 | DEBUG    | kpi_analytics.analytics | suggest_kpi_names('radio') → 4 substring hits
+2026-06-29 18:06:07 | DEBUG    | kpi_analytics.analytics | Returning cached dataset (4199 rows).
+2026-06-29 18:06:07 | DEBUG    | kpi_analytics.analytics | list_kpi_names → 157 names
+2026-06-29 18:06:27 | DEBUG    | kpi_analytics | User input: '4'
+2026-06-29 18:06:27 | DEBUG    | kpi_analytics.analytics | Returning cached dataset (4199 rows).
+2026-06-29 18:06:58 | DEBUG    | kpi_analytics | User input: '4G'
+2026-06-29 18:07:00 | DEBUG    | kpi_analytics | User input: 'apr'
+2026-06-29 18:07:00 | DEBUG    | kpi_analytics.analytics | Returning cached dataset (4199 rows).
+2026-06-29 18:07:00 | INFO     | kpi_analytics.analytics | query_kpi called — KPI: 'Radio Network Availability - Customer Perceived', Tech: '4G', Circle: 'apr'
+2026-06-29 18:07:00 | DEBUG    | kpi_analytics.analytics | Returning cached dataset (4199 rows).
+2026-06-29 18:07:00 | DEBUG    | kpi_analytics.analytics | list_kpi_names → 157 names
+2026-06-29 18:07:00 | DEBUG    | kpi_analytics.analytics | Returning cached dataset (4199 rows).
+2026-06-29 18:07:00 | WARNING  | kpi_analytics.analytics | No rows match KPI='Radio Network Availability - Customer Perceived', Tech='4G'
+2026-06-29 18:07:00 | WARNING  | kpi_analytics | Query error: No data found for KPI 'Radio Network Availability - Customer Perceived' with Technology '4G'.
+2026-06-29 18:07:05 | DEBUG    | kpi_analytics | User input: '3'
+2026-06-29 18:07:05 | INFO     | kpi_analytics | User selected: KPI Autocomplete
+2026-06-29 18:07:11 | DEBUG    | kpi_analytics | User input: 'radio'
+2026-06-29 18:07:11 | DEBUG    | kpi_analytics.analytics | Returning cached dataset (4199 rows).
+2026-06-29 18:07:11 | DEBUG    | kpi_analytics.analytics | list_kpi_names → 157 names
+2026-06-29 18:07:11 | DEBUG    | kpi_analytics.analytics | suggest_kpi_names('radio') → 4 substring hits
+2026-06-29 18:07:21 | DEBUG    | kpi_analytics | User input: '4'
+2026-06-29 18:07:21 | INFO     | kpi_analytics | Application exited normally.
+2026-06-29 18:42:20 | INFO     | kpi_analytics | KPI Analytics Application started.
+2026-06-29 18:42:23 | DEBUG    | kpi_analytics | User input: '1'
+2026-06-29 18:42:23 | INFO     | kpi_analytics | User selected: List Available KPI Names
+2026-06-29 18:42:23 | INFO     | kpi_analytics.analytics | Loading dataset from: D:\kpi_analytics_with_data\kpi_analytics\data\dataset.csv
+2026-06-29 18:42:23 | INFO     | kpi_analytics.analytics | Dataset loaded — 4199 rows, 30 columns.
+2026-06-29 18:42:23 | DEBUG    | kpi_analytics.analytics | list_kpi_names → 157 names
+2026-06-29 18:42:26 | DEBUG    | kpi_analytics | User input: '2'
+2026-06-29 18:42:26 | INFO     | kpi_analytics | User selected: Query KPI Value
+2026-06-29 18:42:30 | DEBUG    | kpi_analytics | User input: 'radio'
+2026-06-29 18:42:30 | DEBUG    | kpi_analytics.analytics | Returning cached dataset (4199 rows).
+2026-06-29 18:42:30 | DEBUG    | kpi_analytics.analytics | list_kpi_names → 157 names
+2026-06-29 18:42:30 | DEBUG    | kpi_analytics.analytics | suggest_kpi_names('radio') → 4 substring hits
+2026-06-29 18:42:30 | DEBUG    | kpi_analytics.analytics | Returning cached dataset (4199 rows).
+2026-06-29 18:42:30 | DEBUG    | kpi_analytics.analytics | list_kpi_names → 157 names
+2026-06-29 18:42:33 | DEBUG    | kpi_analytics | User input: '4'
+2026-06-29 18:42:33 | DEBUG    | kpi_analytics.analytics | Returning cached dataset (4199 rows).
+2026-06-29 18:42:36 | DEBUG    | kpi_analytics | User input: '2G'
+2026-06-29 18:42:40 | DEBUG    | kpi_analytics | User input: 'apR'
+2026-06-29 18:42:40 | DEBUG    | kpi_analytics.analytics | Returning cached dataset (4199 rows).
+2026-06-29 18:42:40 | INFO     | kpi_analytics.analytics | query_kpi called — KPI: 'Radio Network Availability - Customer Perceived', Tech: '2G', Circle: 'apR'
+2026-06-29 18:42:40 | DEBUG    | kpi_analytics.analytics | Returning cached dataset (4199 rows).
+2026-06-29 18:42:40 | DEBUG    | kpi_analytics.analytics | list_kpi_names → 157 names
+2026-06-29 18:42:40 | DEBUG    | kpi_analytics.analytics | Returning cached dataset (4199 rows).
+2026-06-29 18:42:40 | INFO     | kpi_analytics.analytics | query_kpi result — KPI: 'Radio Network Availability - Customer Perceived', Tech: '2G', Circle: 'APR', Value: 0.0
+2026-06-29 18:42:43 | DEBUG    | kpi_analytics | User input: '3'
+2026-06-29 18:42:43 | INFO     | kpi_analytics | User selected: KPI Autocomplete
+2026-06-29 18:42:45 | DEBUG    | kpi_analytics | User input: 'radio'
+2026-06-29 18:42:45 | DEBUG    | kpi_analytics.analytics | Returning cached dataset (4199 rows).
+2026-06-29 18:42:45 | DEBUG    | kpi_analytics.analytics | list_kpi_names → 157 names
+2026-06-29 18:42:45 | DEBUG    | kpi_analytics.analytics | suggest_kpi_names('radio') → 4 substring hits
+2026-06-29 18:42:48 | DEBUG    | kpi_analytics | User input: '4'
+2026-06-29 18:42:48 | INFO     | kpi_analytics | Application exited normally.
+2026-06-29 18:54:56 | INFO     | kpi_analytics | Starting Flask API on 0.0.0.0:5000
+2026-06-29 18:54:56 | INFO     | werkzeug | [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.10.6:5000
+2026-06-29 18:54:56 | INFO     | werkzeug | [33mPress CTRL+C to quit[0m
+2026-06-29 18:55:27 | INFO     | kpi_analytics | GET /kpi — name='Radio Network Availability - Customer Perceived', tech='2G', circle='APR'
+2026-06-29 18:55:27 | INFO     | kpi_analytics.analytics | Loading dataset from: D:\kpi_analytics_with_data\kpi_analytics\data\dataset.csv
+2026-06-29 18:55:27 | INFO     | kpi_analytics.analytics | Dataset loaded — 4199 rows, 30 columns.
+2026-06-29 18:55:27 | INFO     | kpi_analytics.analytics | query_kpi called — KPI: 'Radio Network Availability - Customer Perceived', Tech: '2G', Circle: 'APR'
+2026-06-29 18:55:27 | DEBUG    | kpi_analytics.analytics | Returning cached dataset (4199 rows).
+2026-06-29 18:55:27 | DEBUG    | kpi_analytics.analytics | list_kpi_names → 157 names
+2026-06-29 18:55:27 | DEBUG    | kpi_analytics.analytics | Returning cached dataset (4199 rows).
+2026-06-29 18:55:27 | INFO     | kpi_analytics.analytics | query_kpi result — KPI: 'Radio Network Availability - Customer Perceived', Tech: '2G', Circle: 'APR', Value: 0.0
+2026-06-29 18:55:27 | INFO     | werkzeug | 127.0.0.1 - - [29/Jun/2026 18:55:27] "GET /kpi?name=Radio%20Network%20Availability%20-%20Customer%20Perceived&tech=2G&circle=APR HTTP/1.1" 200 -

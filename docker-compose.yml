@@ -1,0 +1,13 @@
+version: "3.9"
+
+services:
+  kpi-analytics:
+    build: .
+    container_name: kpi-analytics
+
+    ports:
+      - "5000:5000"
+
+    volumes:
+      - ./data:/app/data
+      - ./logs:/app/logs
